@@ -1,0 +1,99 @@
+/* General Body Styles */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f6f8; /* Light grey-blue background */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+  }
+  
+  /* The Main Form Card */
+  .form-container {
+    background-color: #ffffff;
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 400px;
+    border-top: 5px solid #003366; /* Organization Blue Top Border */
+  }
+  .site-logo {
+    max-width: 300px; /* Adjust this value depending on your logo's actual size */
+    height: auto;
+    
+    /* To Center a Block Element: */
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    
+    /* Spacing from top and bottom */
+    margin-top: 30px;
+    margin-bottom: 30px;
+}
+  
+  /* Heading Style */
+  h2 {
+    text-align: center;
+    color: #003366; /* Organization Blue */
+    margin-bottom: 30px;
+    margin-top: 0;
+  }
+  
+  /* Spacing between inputs */
+  .form-group {
+    margin-bottom: 20px;
+  }
+  
+  /* Label Styling */
+  label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: #2c3e50; /* Dark Grey-Blue for readability */
+  }
+  
+  /* Input Field Styling */
+  input[type="text"], 
+  input[list] {
+    width: 100%;
+    padding: 12px;
+    box-sizing: border-box; /* Ensures padding doesn't affect width */
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 14px;
+    transition: all 0.3s ease;
+  }
+  
+  /* --- THE NEON GLOW EFFECT --- */
+  input[type="text"]:focus, 
+  input[list]:focus {
+    outline: none;
+    border-color: #ff8c00; /* Dark Orange Border */
+    /* This creates the Orange Neon Glow */
+    box-shadow: 0 0 10px rgba(255, 140, 0, 0.7); 
+  }
+  
+  /* Submit Button Styling */
+  input[type="submit"] {
+    background-color: #ff8c00; /* Organization Orange */
+    color: white;
+    padding: 12px 30px; /* Medium size padding */
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    width: 100%;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    transition: background-color 0.3s ease, transform 0.2s;
+    margin-top: 10px;
+  }
+  
+  /* Button Hover Effect */
+  input[type="submit"]:hover {
+    background-color: #e67e22; /* Slightly darker orange on hover */
+    transform: translateY(-2px); /* Slight lift effect */
+  }

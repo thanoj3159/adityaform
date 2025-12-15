@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration</title>
+    <link rel="stylesheet" href="Style.css">
+    
+    <style>
+        /* 1. Global Reset & Variables */
+        :root {
+            --primary-color: #004d99; /* College Blue */
+            --accent-color: #cc0000;  /* College Red */
+            --bg-color: #f4f7f6;      /* Light Grey Background */
+            --text-color: #333;
+        }
+
+        * {
+            box-sizing: border-box; /* Ensures padding doesn't break layout width */
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        /* 2. Main Container (The Card) */
+        .main-container {
+            background-color: white;
+            width: 100%;
+            max-width: 500px; /* Limits width on big screens */
+            border-radius: 12px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1); /* Soft shadow */
+            overflow: hidden;
+            border-top: 5px solid var(--primary-color); /* decorative top border */
+        }
+
+        /* 3. Header Section */
+        .header-section {
+            text-align: center;
+            padding: 30px 20px 10px 20px;
+            border-bottom: 1px solid #eee;
+        }
+
+        .site-logo {
+            max-width: 120px; /* Kept it reasonable size */
+            height: auto;
+            margin-bottom: 15px;
+        }
+
+        .college-name {
+            color: var(--primary-color);
+            font-size: 24px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 5px;
+            line-height: 1.2;
+        }
+
+        .college-loc {
+            color: #666;
+            font-size: 14px;
+            font-weight: 500;
+            margin-bottom: 15px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        .badge-container {
+            background-color: #f0f0f0;
+            display: inline-block;
+            padding: 6px 15px;
+            border-radius: 20px;
+        }
+
+        .badge-text {
+            color: var(--accent-color);
+            font-size: 12px;
+            font-weight: 700;
+            text-transform: uppercase;
+        }
+
+        /* 4. Form Section */
+        form {
+            padding: 40px; /* Comfortable spacing */
+        }
+
+        label {
+            display: block;
+            margin-bottom: 8px;
+            color: var(--text-color);
+            font-weight: 600;
+            font-size: 14px;
+        }
+
+        input[type="text"],
+        input[list] {
+            width: 100%;
+            padding: 12px;
+            margin-bottom: 20px;
+            border: 1px solid #ddd;
+            border-radius: 6px;
+            font-size: 16px;
+            transition: all 0.3s ease;
+            background-color: #fafafa;
+        }
+
+        /* Input Focus Effect */
+        input:focus {
+            border-color: var(--primary-color);
+            background-color: #fff;
+            outline: none;
+            box-shadow: 0 0 0 3px rgba(0, 77, 153, 0.1);
+        }
+
+        /* 5. Submit Button */
+        input[type="submit"] {
+            width: 100%;
+            padding: 14px;
+            background-color: var(--primary-color);
+            color: white;
+            border: none;
+            border-radius: 6px;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+            margin-top: 10px;
+        }
+
+        input[type="submit"]:hover {
+            background-color: #003366; /* Darker blue on hover */
+        }
+
+    </style>
+</head>
+<body>
+
+    <div class="main-container">
+        
+        <div class="header-section">
+            <!--<img src="./LOGO.png" alt="Organization Name Logo" class="site-logo">-->
+            
+            <div class="college-name">
+                Aditya College of Engineering
+            </div>
+            
+            <div class="college-loc">
+                Madanapalle
+            </div>
+            
+            <div class="badge-container">
+                <span class="badge-text">(UGC - Autonomous Institution)</span>
+            </div>
+        </div>
+
+        <form action="https://docs.google.com/forms/u/0/d/e/1FAIpQLSeqYwYfVcYek800EeKHmUcA9EbC0VfTu34ZrUhgHgH8gZrD8A/formResponse" id="myForm">
+            <label for="sname">Student Name</label>
+            <input type="text" id="sname" name="entry.1599119834" placeholder="Enter your full name" required>
+
+            <label for="branch">Student Branch</label>
+            <input type="text" id="branch" name="entry.1873597232" placeholder="e.g., CSE, ECE">
+
+            <label for="regno">Registered Number</label>
+            <input list="rollList" id="regno" name="entry.1059205489" placeholder="248P1A31__">
+
+            <datalist id="rollList">
+                <option value="248P1A3101">
+                <option value="248P1A3102">
+                <option value="248P1A3103">
+                <option value="248P1A3104">
+                <option value="248P1A3105">
+                <option value="248P1A3106">
+                <option value="248P1A3107">
+                <option value="248P1A3108">
+                <option value="248P1A3109">
+                <option value="248P1A3110">
+                <option value="248P1A3111">
+                <option value="248P1A3112">
+                <option value="248P1A3113">
+                <option value="248P1A3114">
+                <option value="248P1A3115">
+                <option value="248P1A3116">
+                <option value="248P1A3117">
+                <option value="248P1A3118">
+                <option value="248P1A3119">
+                <option value="248P1A3120">
+                <option value="248P1A3121">
+                <option value="248P1A3122">
+                <option value="248P1A3123">
+                <option value="248P1A3124">
+                <option value="248P1A3125">
+                <option value="248P1A3126">
+                <option value="248P1A3127">
+                <option value="248P1A3128">
+                <option value="248P1A3129">
+                <option value="248P1A3130">
+                <option value="248P1A3131">
+                <option value="248P1A3132">
+                <option value="248P1A3133">
+                <option value="248P1A3134">
+                <option value="248P1A3135">
+                <option value="248P1A3136">
+                <option value="248P1A3137">
+                <option value="248P1A3138">
+                <option value="248P1A3139">
+                <option value="248P1A3140">
+                <option value="248P1A3141">
+                <option value="248P1A3142">
+                <option value="248P1A3143">
+                <option value="248P1A3144">
+                <option value="248P1A3145">
+                <option value="248P1A3146">
+                <option value="248P1A3147">
+                <option value="248P1A3148">
+                <option value="248P1A3149">
+                <option value="248P1A3150">
+                <option value="248P1A3151">
+                <option value="248P1A3152">
+                <option value="248P1A3153">
+                <option value="248P1A3154">
+                <option value="248P1A3155">
+                <option value="248P1A3156">
+                <option value="248P1A3157">
+                <option value="248P1A3158">
+                <option value="248P1A3159">
+                <option value="248P1A3160">
+                <option value="248P1A3161">
+                <option value="248P1A3162">
+                <option value="248P1A3163">
+                <option value="248P1A3164">
+                <option value="248P1A3165">
+                <option value="248P1A3166">
+            </datalist>
+
+            <label for="skill">Technical Skill</label>
+            <input list="skills" id="skill" name="entry.1202853894" placeholder="Select your best skill">
+            
+            <datalist id="skills">
+                <option value="Frontend">
+                <option value="Backend">
+                <option value="Java">
+                <option value="Python">
+                <option value="Full Stack">
+                <option value="Data Science">
+            </datalist>
+            
+            <input type="submit" value="Submit Registration">
+        </form>
+    </div>
+
+    <script>
+        const form = document.getElementById('myForm');
+
+        form.addEventListener('submit', function(event) {
+            // Prevent actual submission
+            event.preventDefault();
+            
+            // Visual feedback: Change button text
+            const btn = form.querySelector('input[type="submit"]');
+            const originalText = btn.value;
+            btn.value = "Submitting...";
+            btn.style.backgroundColor = "#28a745"; // Green color for success feel
+
+            setTimeout(function() {
+                window.location.href = "index2.html"; 
+            }, 1000);
+        });
+    </script>
+
+</body>
+</html>
